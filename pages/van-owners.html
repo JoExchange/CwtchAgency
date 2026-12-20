@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grey Nomads: Get Paid to Advertise on Your Caravan | Cwtch</title>
+<meta name="description" content="Grey nomads and Big Lap travellers: get paid to carry an ad on the front and back of your caravan. Register your van and route with Cwtch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sand:#F6EFE4; --paper:#FFFBF5; --ink:#1F2A24; --muted:#5B6660;
+  --gum:#2E8C7E; --sunset:#DC824F; --sunset-text:#A9542A; --line:#E5DACA;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:18px;line-height:1.65}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;font-weight:700}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+.btn{display:inline-block;background:var(--sunset);color:#4F230E;text-decoration:none;font-weight:700;padding:16px 28px;border-radius:999px;font-size:19px}
+header{padding:20px 0}
+.logo{font-family:Fraunces,serif;font-size:36px;line-height:1.1;font-weight:700;color:var(--gum)}
+.logo small{display:block;font-family:Inter,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-top:6px}
+.hero{background:#6CC4B6;color:var(--ink);padding:72px 0 80px}
+.eyebrow{display:inline-block;font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin-bottom:14px}
+.hero h1{font-size:clamp(36px,5.5vw,58px);margin-bottom:20px;max-width:16ch}
+.hero p{font-size:20px;color:var(--ink);margin-bottom:30px;max-width:40ch}
+section{padding:68px 0}
+h2{font-size:clamp(28px,3.5vw,40px);margin-bottom:28px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+.step .num{width:44px;height:44px;border-radius:50%;background:var(--sand);color:var(--sunset-text);font-family:Fraunces,serif;font-size:22px;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.step h3{font-size:22px;margin-bottom:6px}
+.step p{color:var(--muted);font-size:17px}
+.ticks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px 28px}
+.ticks li{padding-left:34px;position:relative}
+.ticks li::before{content:"✓";position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--gum);color:#fff;font-size:14px;display:flex;align-items:center;justify-content:center}
+.sand{background:var(--sand)}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;font-weight:600;list-style:none}
+.faq summary::after{content:"+";float:right;color:var(--sunset-text);font-size:22px}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--muted);margin-top:10px}
+.form-wrap{background:#fff;border:1px solid var(--line);border-radius:24px;padding:36px;max-width:640px;margin:0 auto}
+.form-wrap h2{margin-bottom:10px}
+.form-wrap > p{color:var(--muted);margin-bottom:10px}
+.ghl-form label{display:block;font-size:15px;font-weight:600;margin:14px 0 6px}
+.ghl-form input,.ghl-form select,.ghl-form textarea{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:17px;background:var(--paper)}
+.ghl-form button{margin-top:20px;width:100%;border:0;cursor:pointer;font:inherit;font-weight:700;font-size:19px}
+.hero .pay{display:block;margin-top:10px;font-weight:700}
+.hero .founding{font-size:16px;margin-top:14px;margin-bottom:0}
+.tbc{background:#FFF1C2;padding:0 4px;border-radius:4px}
+.founder{display:grid;grid-template-columns:200px 1fr;gap:32px;align-items:center}
+.founder .photo{width:200px;height:200px;border-radius:50%;background:var(--sand);border:2px dashed var(--line);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:14px;padding:20px}
+.founder p{color:var(--muted);margin-bottom:12px}
+.founder .press{color:var(--ink);font-size:16px}
+.founder .press a{color:var(--sunset-text);font-weight:600}
+.mid-cta{text-align:center;margin-top:36px}
+@media (max-width:780px){.founder{grid-template-columns:1fr}}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.hero-photo{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 20px 40px -24px rgba(31,42,36,.45)}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.strip figure{margin:0}
+.strip img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:16px}
+.strip figcaption{font-size:15px;color:var(--muted);margin-top:8px}
+.founder img.photo{object-fit:cover;border:0;padding:0}
+@media (max-width:780px){.hero-grid,.strip{grid-template-columns:1fr}}
+footer{padding:36px 0;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
+@media (max-width:780px){
+  .steps{grid-template-columns:1fr}
+  .ticks{grid-template-columns:1fr}
+  .form-wrap{padding:24px}
+  section{padding:52px 0}
+}
+</style>
+</head>
+<body>
+
+<header><div class="wrap"><div class="logo"><img src="../assets/cwtch-logo.png" alt="Cwtch Agency" width="180" height="83" style="display:block;height:auto;max-width:180px"><small>Caravans With Targeted Campaign Hoardings</small></div></div></header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+    <span class="eyebrow">For grey nomads and Big Lap travellers</span>
+    <h1>Get Paid to Advertise on Your Caravan.</h1>
+    <p>You're driving it anyway. Carry an ad on the front and back of your van and earn towards fuel, park fees or a few extra cold ones while you travel.<strong class="pay">Typically <span class="tbc">$[X]–$[Y]</span> a month while your decals are on.</strong></p>
+    <a class="btn" href="#register">Register my van</a>
+    <p class="founding">Founding vans: the first 50 to register get first pick of campaigns.</p>
+    </div>
+    <img class="hero-photo" src="../assets/evening-drinks.jpg" alt="Couple relaxing with a drink beside their caravan at sunset in the outback" width="1400" height="933">
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>How It Works</h2>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>Register Your Van</h3><p>Tell us about your van and where you're heading over the next few months.</p></div>
+      <div class="step"><div class="num">2</div><h3>Get Matched</h3><p>When a brand wants to be seen on your route, we'll offer you the campaign. You stay in control of which brands you work with.</p></div>
+      <div class="step"><div class="num">3</div><h3>Travel and Get Paid</h3><p>A professional fits decals to the front and back of your van. You keep travelling as normal and get paid while it's on.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Keep Doing What You Love</h2>
+    <div class="strip">
+      <figure><img src="../assets/bbq.jpg" alt="Friends laughing around a barbecue at a caravan park at dusk" loading="lazy" width="1400" height="933"><figcaption>New friends at every park</figcaption></figure>
+      <figure><img src="../assets/great-ocean-road.jpg" alt="Couple at a lookout above the Twelve Apostles" loading="lazy" width="1400" height="933"><figcaption>The places you've always meant to see</figcaption></figure>
+      <figure><img src="../assets/hiking.jpg" alt="Couple walking a red rock canyon rim trail" loading="lazy" width="1400" height="933"><figcaption>Your route, your pace</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sand">
+  <div class="wrap">
+    <h2>No Catches</h2>
+    <ul class="ticks">
+      <li>No cost to you, ever</li>
+      <li>Removable vinyl that comes off cleanly</li>
+      <li>Fitted by local professionals</li>
+      <li>You choose which brands you carry</li>
+      <li>Travel your own route, at your own pace</li>
+      <li>Just the front and back panels, no full wraps</li>
+      <li>We pay for fitting and removal</li>
+      <li>Take the decals off early if you need to</li>
+    </ul>
+    <div class="mid-cta"><a class="btn" href="#register">Register my van</a></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="founder">
+      <img class="photo" src="../assets/jo.jpg" alt="Jo Yates, founder of Cwtch" width="200" height="200">
+      <div>
+        <h2>Who's Behind Cwtch</h2>
+        <p>I'm Jo Yates, and I'm Welsh. Cwtch (say "cutch") means a warm, safe space, like a cuddle.</p>
+        <p>Some of my best childhood memories are of travelling Europe with my family in our trailer tent. To me, a caravan is exactly that: a warm, safe space that also lets you explore. Cwtch is about helping you see more of Australia, with a bit of extra money in your pocket.</p>
+        <p>Before Cwtch, I spent more than 15 years producing advertising campaigns in Sydney, so your van will be in good hands with professional artwork and proper fitting.</p>
+        <p>I'm based in Noosa, and you can always reach me at jo@cwtch.agency.</p>
+        <p class="press"><strong>As featured in</strong> <a href="https://www.mamamia.com.au/jo-yates-health-career-pivot/" target="_blank" rel="noopener">Mamamia</a> and <a href="https://noosatoday.com.au/news/11-06-2026/cancer-survivor-turns-fashion-into-force/" target="_blank" rel="noopener">Noosa Today</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details open><summary>What does Cwtch mean?</summary><p>Cwtch (say "cutch") is Welsh for a warm, safe space. It's also what we do: Caravans With Targeted Campaign Hoardings.</p></details>
+    <details open><summary>How much will I get paid?</summary><p>Typically <span class="tbc">$[X]–$[Y]</span> a month while your decals are on, depending on the route and the brand. You'll see exactly what's on offer for your route before you commit to anything.</p></details>
+    <details open><summary>Will it damage my van?</summary><p>We only use removable vinyl designed for vehicles, fitted and taken off by professionals. We photograph your van before fitting, and if the decal does cause damage, we cover the repair under your agreement.</p></details>
+    <details open><summary>Can I take the decals off early?</summary><p>Yes. Give us <span class="tbc">[X] days'</span> notice and we'll arrange removal at a local sign shop, at no cost to you.</p></details>
+    <details open><summary>Will it affect my insurance?</summary><p>Let your insurer know before fitting. We'll give you the decal details they need.</p></details>
+    <details open><summary>Will you track my van?</summary><p>While a campaign is on, a small GPS tracker logs the route so we can show the brand where its ad has been. You can see the same data we see. Brands only get towns and regions, never your exact location, and the tracker comes back to us when the decals come off.</p></details>
+    <details open><summary>Do I have to change my plans?</summary><p>No. We match brands to where you're already going.</p></details>
+    <details open><summary>What kind of van do I need?</summary><p>Most touring caravans with a flat-ish front and rear panel will suit. Tell us about yours and we'll check.</p></details>
+  </div>
+</section>
+
+<section id="register">
+  <div class="wrap">
+    <div class="form-wrap">
+      <h2>Register Your Van</h2>
+      <p>No obligation. We'll be in touch when a brand wants your route.</p>
+      <!-- GHL: replace this demo form with your GoHighLevel form embed code -->
+      <form class="ghl-form" onsubmit="event.preventDefault();this.innerHTML='<h3>Thanks!</h3><p>Safe travels. We\'ll be in touch.</p>'">
+        <label for="n">Your name</label><input id="n" required>
+        <label for="e">Email</label><input id="e" type="email" required>
+        <label for="p">Mobile</label><input id="p" type="tel" required>
+        <label for="v">Van make, model and year</label><input id="v" placeholder="e.g. Jayco Silverline 2021">
+        <label for="w">Where are you now?</label><input id="w" placeholder="Town or region">
+        <label for="r">Where are you heading over the next 3 months?</label><textarea id="r" rows="3" placeholder="e.g. Noosa up to Cairns, then across to Darwin"></textarea>
+        <label for="h">How did you hear about us?</label>
+        <select id="h"><option>Facebook group</option><option>Caravan park</option><option>A friend</option><option>Other</option></select>
+        <button class="btn" type="submit">Register my van</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">© 2026 Cwtch Agency · Noosa, Queensland</div></footer>
+
+</body>
+</html>
